@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Maestro — a safety-and-sanity plugin suite for Meta Muse Code">
+</p>
+
 # muse-maestro
 
 **A safety-and-sanity plugin suite for [Meta Muse Code](https://github.com/facebookresearch) (Muse Spark 1.3) — seven small, native, fail-open plugins that give a `--yolo` coding agent a safety floor without slowing it down.**
@@ -10,9 +14,6 @@
   <img src="https://img.shields.io/badge/built%20with-native%20.muse--plugin-8B5CF6?style=flat-square&labelColor=0A0A0F" alt="native .muse-plugin hooks">
 </p>
 
-<p align="center">
-  <img src="assets/banner.svg" alt="Maestro — a safety-and-sanity plugin suite for Meta Muse Code">
-</p>
 
 <p align="center">
   <img src="assets/demo.svg" alt="maestro-guardrail denying a catastrophic rm -rf ~/ (real hook output)">
